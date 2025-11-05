@@ -1,0 +1,29 @@
+# FastAPI backend dependencies
+fastapi==0.115.5
+uvicorn==0.32.1
+python-multipart==0.0.6
+pydantic==2.9.2
+
+# Database
+SQLAlchemy==2.0.35
+
+# OCR and image processing
+pytesseract==0.3.13
+pdf2image==1.17.0
+pillow==10.4.0
+
+# Vector embeddings and similarity
+sentence-transformers==3.2.1
+scikit-learn==1.5.2
+numpy==1.26.4
+rapidfuzz==3.10.1
+
+# LLM and LangChain
+langchain==0.3.7
+langchain-google-genai==2.0.1
+google-generativeai==0.8.3
+
+# Utilities
+python-dotenv==1.0.1
+dateparser==1.2.0
+pandas==2.2.3
